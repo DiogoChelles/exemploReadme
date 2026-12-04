@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="https://shields.io" />
+  <img src="https://shields.io" alt="License MIT" />
   <img src="https://shields.io" alt="Website Status" />
   <img src="https://shields.io" alt="Node.js" />
   <img src="https://shields.io" alt="Docker" />
