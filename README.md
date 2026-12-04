@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/Frame 13.svg" alt="Logo" width="340" />
+  <img src="Assets/Frame 13.svg" alt="Logo" width="540" />
 </p>
 
 <h1 align="center">Nome do Projeto — Web Music Platform</h1>
