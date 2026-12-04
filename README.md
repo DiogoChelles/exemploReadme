@@ -2,21 +2,20 @@
   <img src="Assets/Frame 13.svg" alt="Logo" width="540" />
 </p>
 
-<h1 align="center">Nome do Projeto — Web Music Platform</h1>
-
 <p align="center">
   Plataforma web de streaming e gerenciamento de acervo musical disponível em <a href="https://seudominio.com"><strong>seudominio.com</strong></a>.
 </p>
 
 <p align="center">
-  <img src="https://shields.io" alt="License MIT" />
+  <img src="[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+" alt="License MIT" />
   <img src="https://shields.io" alt="Website Status" />
   <img src="https://shields.io" alt="Node.js" />
   <img src="https://shields.io" alt="Docker" />
 </p>
 
 ## Sobre o Projeto
-O **Nome do Projeto** é uma aplicação web construída para catalogar e reproduzir arquivos de áudio via streaming HTTP. Diferente de aplicativos nativos, toda a experiência ocorre no navegador com suporte a cache local e controles de mídia do sistema operacional (Media Session API).
+O **MusicHub** é uma aplicação web construída para catalogar e reproduzir arquivos de áudio via streaming HTTP. Diferente de aplicativos nativos, toda a experiência ocorre no navegador com suporte a cache local e controles de mídia do sistema operacional (Media Session API).
 
 ## Arquitetura do Sistema
 ```text
