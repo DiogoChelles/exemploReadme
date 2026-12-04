@@ -7,7 +7,8 @@
 </p>
 
 <p align="center">
-  <img src="[![License: MIT](https://shields.io)](https://opensource.org)" />
+  <img src="[![License: MIT](https://shields.io)](https://opensource.org)
+" />
   <!-- <img src="https://shields.io" alt="Website Status" />
   <img src="https://shields.io" alt="Node.js" />
   <img src="https://shields.io" alt="Docker" /> -->
