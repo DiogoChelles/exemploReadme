@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/Frame 15 (1).svg" alt="Logo" width="540" />
+  <img src="Assets/MusicHub.svg" alt="Logo" width="540" />
 </p>
 
 <p align="center">
@@ -43,11 +43,11 @@ O **MusicHub** é uma aplicação web construída para catalogar e reproduzir ar
    Aponte seu domínio `.com` para a porta exposta pela aplicação (ex.: `localhost:3000`).
 
 ## 👥 Contribuição
-- Diogo Chelles
-- Gabriel 
-- Gael 
-- Tchindjia
-- Willian
+- Diogo Chelles (Scrum Master, Developer)
+- Gabriel (Developer)
+- Gael (Developer)
+- Tchindjia (Product Owner, Developer)
+- Willian (Developer)
 
 
 ## Licença
