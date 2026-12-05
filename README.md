@@ -9,8 +9,6 @@
 <p align="center">
   <img src="https://img.shields.io/badge/license-mit-brightgreen?style=for-the-badge" />
   <img src="https://shields.io" alt="Website Status" />
-  <img src="https://shields.io" alt="Node.js" />
-  <img src="https://shields.io" alt="Docker" />
 </p>
 
 ## Sobre o Projeto
@@ -45,12 +43,12 @@ O **MusicHub** é uma aplicação web construída para catalogar e reproduzir ar
    Aponte seu domínio `.com` para a porta exposta pela aplicação (ex.: `localhost:3000`).
 
 ## Contribuição
-Contribuições são bem-vindas!
-1. Faça um **Fork** do projeto.
-2. Crie uma branch para sua feature (`git checkout -b feature/nova-funcionalidade`).
-3. Faça o commit das suas alterações (`git commit -m 'Adiciona nova funcionalidade'`).
-4. Envie para o repositório remoto (`git push origin feature/nova-funcionalidade`).
-5. Abra um **Pull Request**.
+- Diogo Chelles
+- Gabriel 
+- Gael 
+- Tchindjia
+- Willian
+
 
 ## Licença
 Distribuído sob a licença **MIT**. Consulte `LICENSE` para mais informações.
