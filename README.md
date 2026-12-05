@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Assets/Frame 13.svg" alt="Logo" width="540" />
+  <img src="Assets/Frame 15 (1).svg" alt="Logo" width="540" />
 </p>
 
 <p align="center">
