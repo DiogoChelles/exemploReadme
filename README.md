@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-mit-brightgreen?style=for-the-badge" />
-  <img src="![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white))" />
+  <img src="https://img.shields.io/badge/maintained-yes-brightgreen?style=for-the-badge" />
 </p>
 
 ## Sobre o Projeto
