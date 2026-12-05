@@ -8,7 +8,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-mit-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/maintained-yes-brightgreen?style=for-the-badge" />
 </p>
 
 ## Sobre o Projeto
