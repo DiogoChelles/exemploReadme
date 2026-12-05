@@ -42,7 +42,7 @@ O **MusicHub** é uma aplicação web construída para catalogar e reproduzir ar
 3. **Configure o Proxy Reverso (Nginx):**
    Aponte seu domínio `.com` para a porta exposta pela aplicação (ex.: `localhost:3000`).
 
-## Contribuição
+## 👥 Contribuição
 - Diogo Chelles
 - Gabriel 
 - Gael 
