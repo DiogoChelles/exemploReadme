@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/license-mit-brightgreen?style=for-the-badge" />
-  <img src="[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://GitHub.com/Naereen/StrapDown.js/graphs/commit-activity)" />
+  <img src="[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/DiogoChelles/exemploReadme/pulse)">
 </p>
 
 ## Sobre o Projeto
